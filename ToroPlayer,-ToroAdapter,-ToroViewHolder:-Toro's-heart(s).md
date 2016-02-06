@@ -45,6 +45,9 @@ Those built-in components helps user to start from very simple ViewHolder. For m
 
 - If pressed player is not the current player, and it wants to play, and it is able to play, and current **Toro**'s strategy allows it to play, **Toro** will active this player, and pause the current player if there is any.
 
+<img src="https://github.com/eneim/Toro/blob/master/art/sample_5.gif" width="180">
+
+**These feature will be very helpful if your client has a grid of Videos, or has many list in same Window, by which **Toro** may not know which video you would like to play most (since there will be many on them staying in the same row). By enable long press support, your user could long-press on a Video to trigger its playback.**
 By calling ```#setOnItemLongClickListener()``` and setup the callback, your ViewHolder could give the same benefit of ```ListView#setOnItemLongClickListener```. By default, your ViewHolder will set the listener to its ```ViewHolder#itemView``` (note that this object is final and will never be null).
 
 By default, **ToroViewHolder** and all its extension don't support this. But users can always trigger this by extends the default components or create their own ones, and return **true** from ```ToroViewHolder#allowLongPressSupport()```.
