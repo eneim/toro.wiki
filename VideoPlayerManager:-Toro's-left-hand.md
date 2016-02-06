@@ -1,4 +1,4 @@
-# VideoPlayerManager (see [VideoPlayerManager](https://github.com/eneim/Toro/blob/master/toro/src/main/java/im/ene/lab/toro/VideoPlayerManager.java)) and [VideoPlayerManagerImpl](https://github.com/eneim/Toro/blob/master/toro/src/main/java/im/ene/lab/toro/VideoPlayerManagerImpl.java)
+# VideoPlayerManager (see [VideoPlayerManager](https://github.com/eneim/Toro/blob/master/toro/src/main/java/im/ene/lab/toro/VideoPlayerManager.java))
 
 **VideoPlayerManager** provide a simple interface for **Toro** to handle playback. It was created with the following targets:
 
