@@ -39,13 +39,13 @@ Those built-in components helps user to start from very simple ViewHolder. For m
 
 ## [ToroAdapter$ViewHolder#setOnItemLongClickListener(View.OnLongClickListener)](https://github.com/eneim/Toro/blob/master/toro/src/main/java/im/ene/lab/toro/ToroAdapter.java#L68)
 
-**Toro**'s ViewHolder comes with a interesting long click support for every ViewHolder extends it. By calling ```#setOnItemLongClickListener()``` and setup the callback, your ViewHolder could give the same benefit of ```ListView#setOnItemLongClickListener```. By default, your ViewHolder will set the listener to its ```ViewHolder#itemView``` (note that this object is final and will never be null).
-
-**Toro** and its [helper](https://github.com/eneim/Toro/blob/master/toro/src/main/java/im/ene/lab/toro/RecyclerViewItemHelper.java) provides long press support, which will:
+**Toro**'s ViewHolder comes with an interesting long click support for every ViewHolder extends it. **Toro** and its [helper](https://github.com/eneim/Toro/blob/master/toro/src/main/java/im/ene/lab/toro/RecyclerViewItemHelper.java) provides long press support, which will:
 
 - Pause a player if user long-press on ***currently playing player***, and resume it if user long-press on it again.
 
 - If pressed player is not the current player, and it wants to play, and it is able to play, and current **Toro**'s strategy allows it to play, **Toro** will active this player, and pause the current player if there is any.
+
+By calling ```#setOnItemLongClickListener()``` and setup the callback, your ViewHolder could give the same benefit of ```ListView#setOnItemLongClickListener```. By default, your ViewHolder will set the listener to its ```ViewHolder#itemView``` (note that this object is final and will never be null).
 
 By default, **ToroViewHolder** and all its extension don't support this. But users can always trigger this by extends the default components or create their own ones, and return **true** from ```ToroViewHolder#allowLongPressSupport()```.
 
