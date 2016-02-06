@@ -20,4 +20,4 @@
 
 - Simply implement ```ToroStrategy``` interface and provide expected result.
 
-- !IMPORTANT: at the moment, ```ToroStrategy#allowsImmediateReplay``` is not being used. This method is suppose to tell if a Player is allowed to resume right after it stop playing or not. There's still not a good reason and implementation for it, so just hang on.
+- **!IMPORTANT**: at the moment, [```ToroStrategy#allowsImmediateReplay```](https://github.com/eneim/Toro/blob/master/toro/src/main/java/im/ene/lab/toro/ToroStrategy.java#L52) is not being used. This method is suppose to tell if a Player is allowed to resume right after it stop playing or not. There's still not a good reason and implementation for it, so just hang on.
