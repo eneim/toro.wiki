@@ -1,1 +1,0 @@
-# New in Toro 2.x
