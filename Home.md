@@ -14,7 +14,7 @@
 
 1. Pre-requirement
 
-> Android SDK level 16 (4.1) and above.
+  > Android SDK level 16 (4.1) and above.
 
 2. Setup dependencies
 
