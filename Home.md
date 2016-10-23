@@ -18,6 +18,6 @@
 
 2. Setup dependencies
 
-```groovy
-
+```groovy(build.gradle)
+compile
 ```
