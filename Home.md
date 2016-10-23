@@ -18,6 +18,23 @@
 
 2. Setup dependencies
 
-```groovy(build.gradle)
-compile
+```groovy
+// optional: include in root project's build.gradle
+ext {
+  toroVersion = '2.1.0'
+}
+
+// include in your module (app or library)
+// include only core Toro library
+compile "im.ene.toro2:toro:${toroVersion}"
+
+// include extension for ExoPlayer v2 (Toro is included already)
+compile "im.ene.toro2:extension-exoplayer2:${toroVersion}"
+// include extension for ExoPlayer v1 (Toro is included already)
+compile "im.ene.toro2:extension-exoplayer:${toroVersion}"
+// include extension for Legacy MediaPlayer (Toro is included already)
+compile "im.ene.toro2:extension-mediaplayer:${toroVersion}"
+
+// include Toro extended helper (Toro and ExoPlayer v2 extension is included already)
+compile "im.ene.toro2:toro-extended:${toroVersion}"
 ```
