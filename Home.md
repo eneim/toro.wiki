@@ -38,3 +38,5 @@ compile "im.ene.toro2:extension-mediaplayer:${toroVersion}"
 // include Toro extended helper (Toro and ExoPlayer v2 extension is included already)
 compile "im.ene.toro2:toro-extended:${toroVersion}"
 ```
+
+3. Starter Guide
