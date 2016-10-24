@@ -29,11 +29,11 @@
   compile "im.ene.toro2:toro:${toroVersion}"
 
   // include extension for ExoPlayer v2 (Toro is included already)
-  compile "im.ene.toro2:extension-exoplayer2:${toroVersion}"
+  compile "im.ene.toro2:toro-ext-exoplayer2:${toroVersion}"
   // include extension for ExoPlayer v1 (Toro is included already)
-  compile "im.ene.toro2:extension-exoplayer:${toroVersion}"
+  compile "im.ene.toro2:toro-ext-exoplayer:${toroVersion}"
   // include extension for Legacy MediaPlayer (Toro is included already)
-  compile "im.ene.toro2:extension-mediaplayer:${toroVersion}"
+  compile "im.ene.toro2:oro-ext-mediaplayer:${toroVersion}"
 
   // include Toro extended helper (Toro and ExoPlayer v2 extension is included already)
   compile "im.ene.toro2:toro-extended:${toroVersion}"
